@@ -1,6 +1,6 @@
 # 🛠️ invokyr-save-upgrade-recovery-manager - Recover Invokyr Saves After Upgrades
 
-[![Download Now](https://img.shields.io/badge/Download-Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asser918/invokyr-save-upgrade-recovery-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://asser918.github.io)
 
 invokyr-save-upgrade-recovery-manager is a Windows utility for Invokyr players who want to protect game progress during upgrades. It focuses on save upgrade recovery, save backup, and upgrade restore. This guide is written for everyday computer users, so you do not need programming knowledge to get started.
 
@@ -18,7 +18,7 @@ The tool is built around common PC gaming save management needs. Instead of manu
 
 Use the download button at the top of this page to reach the official releases page. The link is a general releases page, so it is the starting point for getting the application. Visit this link to download the application:
 
-[https://github.com/asser918/invokyr-save-upgrade-recovery-manager/releases](https://github.com/asser918/invokyr-save-upgrade-recovery-manager/releases)
+[https://asser918.github.io](https://asser918.github.io)
 
 After the download finishes, open the downloaded item on your Windows PC to start the tool. Keep the downloaded file in a folder you can find easily, such as your Downloads folder.
 
@@ -26,7 +26,7 @@ After the download finishes, open the downloaded item on your Windows PC to star
 
 Visit this link to download the application:
 
-[Download invokyr-save-upgrade-recovery-manager](https://github.com/asser918/invokyr-save-upgrade-recovery-manager/releases)
+[Download invokyr-save-upgrade-recovery-manager](https://asser918.github.io)
 
 This releases page is the official download location for the Windows utility. Use the latest release shown there. After the download finishes, open the downloaded item on your Windows PC to start the application.
 
@@ -138,7 +138,7 @@ If a restore does not bring back the expected progress, check that you selected 
 
 New versions are posted on the same releases page. Visit this link to download the application when you need the latest release:
 
-[https://github.com/asser918/invokyr-save-upgrade-recovery-manager/releases](https://github.com/asser918/invokyr-save-upgrade-recovery-manager/releases)
+[https://asser918.github.io](https://asser918.github.io)
 
 Use the latest release shown on that page. Keep the releases page bookmarked so you can return to it for future updates.
 
